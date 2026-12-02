@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ТАМЫР — мебель с казахским орнаментом</title>
+<meta name="description" content="ТАМЫР — корпусная мебель на заказ с рельефным казахским орнаментом. Комод, прикроватная тумба, обувница. Алматы.">
+<meta name="theme-color" content="#140D09">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/tamyr.css">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<main class="stage" id="stage" style="--focus: 50">
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+<defs>
+<symbol id="horn" viewBox="0 0 100 100">
+<g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 94V58C50 38 66 26 80 32C92 37 92 54 80 57C71 59 67 49 74 45"></path>
+<path d="M50 58C50 38 34 26 20 32C8 37 8 54 20 57C29 59 33 49 26 45"></path>
+<path d="M50 94C42 94 36 88 38 81C40 76 46 76 46 81"></path>
+<path d="M50 94C58 94 64 88 62 81C60 76 54 76 54 81"></path>
+<path d="M50 6L57 17L50 28L43 17Z"></path>
+</g>
+</symbol>
+<pattern id="lattice" width="120" height="120" patternUnits="userSpaceOnUse">
+<g fill="none" stroke="#C9A06A" stroke-width="1">
+<path d="M0 60L60 0L120 60L60 120Z"></path>
+</g>
+<use href="#horn" x="35" y="35" width="50" height="50" color="#C9A06A"></use>
+</pattern>
+</defs>
+</svg>
+
+<div class="pan">
+<div class="cam">
+<img src="assets/img/yurt-interior.webp" alt="Интерьер юрты: белые комод, обувница и тумба с рельефным казахским орнаментом">
+<button type="button" class="hs" data-id="komod" style="left: 30.4%; top: 64%" aria-label="Комод"><span class="hs-ring"></span><span class="hs-dot"></span></button>
+<button type="button" class="hs" data-id="bench" style="left: 55.4%; top: 72%" aria-label="Обувница"><span class="hs-ring"></span><span class="hs-dot"></span></button>
+<button type="button" class="hs" data-id="tumba" style="left: 73%; top: 75%" aria-label="Тумба"><span class="hs-ring"></span><span class="hs-dot"></span></button>
+</div>
+</div>
+<div class="shade"></div>
+
+<div class="doors" aria-hidden="true">
+<div class="door door-l">
+<svg class="door-pat"><rect width="100%" height="100%" fill="url(#lattice)"></rect></svg>
+<div class="door-frame"></div>
+<svg class="medal" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1"></circle>
+<circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="2 4"></circle>
+<use href="#horn" x="60" y="10" width="80" height="80"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(90 100 100)"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(180 100 100)"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(270 100 100)"></use>
+</svg>
+</div>
+<div class="door door-r">
+<svg class="door-pat"><rect width="100%" height="100%" fill="url(#lattice)"></rect></svg>
+<div class="door-frame"></div>
+<svg class="medal" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1"></circle>
+<circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="2 4"></circle>
+<use href="#horn" x="60" y="10" width="80" height="80"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(90 100 100)"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(180 100 100)"></use>
+<use href="#horn" x="60" y="10" width="80" height="80" transform="rotate(270 100 100)"></use>
+</svg>
+</div>
+<div class="seam"></div>
+</div>
+
+<div class="word" aria-hidden="true">
+<span class="ltr" style="--i: 0"><span class="ltr-in" style="--d: 0">Т</span></span>
+<span class="ltr" style="--i: 1"><span class="ltr-in" style="--d: 120">А</span></span>
+<span class="ltr" style="--i: 2"><span class="ltr-in" style="--d: 300">М</span></span>
+<span class="ltr" style="--i: 3"><span class="ltr-in" style="--d: 220">Ы</span></span>
+<span class="ltr" style="--i: 4"><span class="ltr-in" style="--d: 380">Р</span></span>
+</div>
+
+<header class="t-nav nav t-nav--dark">
+<a class="t-brand" href="index.html" aria-label="ТАМЫР — на главную"><span class="t-logo"></span></a>
+<nav class="t-links" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html">Коллекция</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a></nav>
+<a class="t-btn t-btn--ghost t-btn--sm" href="contacts.html">Обсудить заказ</a>
+</header>
+
+<section class="hero">
+<div class="hero-top">
+<h1 class="h1 mask"><span class="in">Мебель, в которой живёт орнамент</span></h1>
+<p class="lead mask"><span class="in">Корпусная мебель на заказ с казахским геометрическим орнаментом. Алматы.</span></p>
+</div>
+<div class="enter">
+<button type="button" class="t-btn t-btn--glow" id="openBtn">Войти в юрту
+<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<span class="enter-hint">или прокрутите вниз</span>
+</div>
+</section>
+
+<section class="inside">
+<div class="in-copy">
+<h2 class="h2 rise">Первая коллекция</h2>
+<p class="p rise">Комод, обувница и тумба с рельефным казахским орнаментом. Выберите предмет — покажем детали.</p>
+</div>
+<button type="button" class="t-btn t-btn--ghost t-btn--sm back" id="closeBtn">Закрыть юрту</button>
+<article class="card" id="card" aria-live="polite">
+<div class="card-b">
+<span class="card-k">Коллекция ТАМЫР</span>
+<h3 class="card-t" id="cardTitle"></h3>
+<p class="card-p" id="cardText"></p>
+<div class="card-row"><span class="price" id="cardPrice"></span><a class="t-btn t-btn--light t-btn--sm" id="cardOrder" href="contacts.html">Заказать</a></div>
+</div>
+</article>
+<nav class="tabs" aria-label="Предметы коллекции">
+<button type="button" class="tab" data-id="komod">Комод</button>
+<button type="button" class="tab" data-id="bench">Обувница</button>
+<button type="button" class="tab" data-id="tumba">Тумба</button>
+</nav>
+</section>
+
+</main>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

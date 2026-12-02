@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Контакты — ТАМЫР</title>
+<meta name="description" content="Заказать мебель ТАМЫР: WhatsApp +7 705 987 90 10, Instagram @tamyrmebel.kz. Алматы.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/tamyr.css">
+<link rel="stylesheet" href="assets/css/contacts.css">
+</head>
+<body>
+<div class="page">
+
+<header class="t-nav">
+<a class="t-brand" href="index.html" aria-label="ТАМЫР — на главную"><span class="t-logo"></span></a>
+<nav class="t-links" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html">Коллекция</a><a href="catalog.html">Каталог</a><a class="on" href="contacts.html">Контакты</a></nav>
+<a class="t-btn t-btn--outline t-btn--sm" href="contacts.html">Обсудить заказ</a>
+</header>
+<div class="wrap">
+
+
+<section class="hero">
+<div>
+<span class="t-eyebrow rise">Контакты</span>
+<h1 class="t-display rise d1" style="margin-top: 14px">Обсудим вашу мебель</h1>
+</div>
+<p class="lead rise d2">Расскажите, что нужно вашему дому: предмет, размеры, интерьер. Подберём решение из коллекции ТАМЫР или сделаем под ваши размеры.</p>
+</section>
+
+<section class="main">
+<div id="form">
+<div class="done" id="done" role="status" hidden>
+<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#8A5A34" stroke-width="1.4"></circle><path d="M12 20.5l5.5 5.5L28.5 15" fill="none" stroke="#8A5A34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h2 class="t-h3">Заявка отправлена</h2>
+<p class="sub" style="margin: 0">Спасибо! Мы свяжемся с вами в выбранном мессенджере в ближайшее рабочее время.</p>
+<button type="button" class="t-btn t-btn--outline" id="resetBtn">Отправить ещё одну</button>
+</div>
+<div id="formWrap">
+<h2 class="t-h3">Заявка на расчёт</h2>
+<p class="sub">Ответим и рассчитаем стоимость. Поля со звёздочкой обязательны.</p>
+<form class="form" id="leadForm" novalidate>
+<div class="two">
+<div class="field"><label for="c-name">Имя *</label><input class="t-input" id="c-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться"></div>
+<div class="field"><label for="c-phone">Телефон *</label><input class="t-input" id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></div>
+</div>
+<fieldset class="field" style="margin: 0; padding: 0; border: 0">
+<legend class="legend" style="margin-bottom: 8px">Что интересует</legend>
+<div class="chips">
+<button type="button" class="t-chip" data-group="product" aria-pressed="false">Комод</button>
+<button type="button" class="t-chip" data-group="product" aria-pressed="false">Тумба</button>
+<button type="button" class="t-chip" data-group="product" aria-pressed="false">Обувница</button>
+<button type="button" class="t-chip" data-group="product" aria-pressed="false">Консоль</button>
+<button type="button" class="t-chip" data-group="product" aria-pressed="false">Другое</button>
+</div>
+</fieldset>
+<fieldset class="field" style="margin: 0; padding: 0; border: 0">
+<legend class="legend" style="margin-bottom: 8px">Как удобнее связаться</legend>
+<div class="chips">
+<button type="button" class="t-chip on" data-group="method" data-value="whatsapp" aria-pressed="true">WhatsApp</button>
+<button type="button" class="t-chip" data-group="method" data-value="call" aria-pressed="false">Звонок</button>
+<button type="button" class="t-chip" data-group="method" data-value="telegram" aria-pressed="false">Telegram</button>
+</div>
+</fieldset>
+<div class="field"><label for="c-msg">Размеры и пожелания</label><textarea class="t-input" id="c-msg" name="msg" placeholder="Например: комод шириной 140 см в спальню, светлый цвет"></textarea></div>
+<div class="submit-row">
+<button type="submit" class="t-btn t-btn--primary" style="min-height: 52px; padding: 0 28px">Отправить заявку</button>
+<span class="err" id="formErr" role="alert" hidden>Укажите имя и телефон</span>
+</div>
+<p class="consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+</form>
+</div>
+</div>
+
+<aside class="side">
+<div>
+<h2 class="t-h3">Напишите нам</h2>
+<p class="sub" style="margin-bottom: 16px">Быстрее всего отвечаем в WhatsApp. Алматы.</p>
+<div class="channels">
+<a class="ch" href="https://wa.me/77059879010"><span class="ch-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg></span><span class="ch-b"><span class="ch-k">WhatsApp</span><span class="ch-v">+7 705 987 90 10</span></span><svg class="ch-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg></a>
+<a class="ch" href="https://instagram.com/tamyrmebel.kz"><span class="ch-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="17" cy="7" r="1" fill="currentColor"></circle></svg></span><span class="ch-b"><span class="ch-k">Instagram</span><span class="ch-v">@tamyrmebel.kz</span></span><svg class="ch-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg></a>
+<a class="ch" href="tel:+77059879010"><span class="ch-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg></span><span class="ch-b"><span class="ch-k">Телефон</span><span class="ch-v">+7 705 987 90 10</span></span><svg class="ch-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg></a>
+</div>
+</div>
+</aside>
+</section>
+
+
+<section class="b2b">
+<div>
+<h2 class="t-h3">Дизайнерам и бизнесу</h2>
+<p>Работаем с дизайнерами интерьера и компаниями: комплектация объектов, мебель по вашим чертежам, партнёрские условия.</p>
+</div>
+<a class="t-btn t-btn--light" href="https://wa.me/77059879010">Стать партнёром</a>
+</section>
+
+<footer class="t-foot">
+<a class="t-brand" href="index.html" aria-label="ТАМЫР — на главную"><span class="t-logo"></span></a>
+<nav class="t-foot-links" aria-label="Ссылки в подвале"><a href="collection.html">Коллекция</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a href="https://wa.me/77059879010">WhatsApp</a><a href="https://instagram.com/tamyrmebel.kz">Instagram</a></nav>
+<small>© 2026 ТАМЫР · Алматы</small>
+</footer>
+
+</div>
+</div>
+<script src="assets/js/contacts.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дизайн-система — ТАМЫР</title>
+<meta name="description" content="Цвета, шрифты, кнопки и компоненты сайта ТАМЫР.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/tamyr.css">
+<link rel="stylesheet" href="assets/css/design-system.css">
+</head>
+<body>
+<div class="ds">
+<div class="wrap">
+
+<header style="display: flex; flex-direction: column; gap: 16px; padding: 64px 0 56px">
+<span class="t-eyebrow">Сайт ТАМЫР · v1</span>
+<h1 class="t-display">Дизайн-система</h1>
+<p class="t-lead" style="max-width: 640px">Единые цвета, шрифты, кнопки и блоки для всех страниц сайта: главная, коллекция, каталог, карточка товара, контакты. Все страницы подключают один файл стилей — assets/css/tamyr.css.</p>
+</header>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">01</span><h2 class="t-h3">Логотип</h2><p class="note">Wordmark «ТАМЫР». На светлом — цвет Ink, на тёмном — Cream. Ширина в шапке 128 px.</p></div>
+<div class="logos">
+<div class="logo-tile"><span class="t-logo" role="img" aria-label="Логотип ТАМЫР на светлом"></span></div>
+<div class="logo-tile dark"><span class="t-logo" role="img" aria-label="Логотип ТАМЫР на тёмном"></span></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">02</span><h2 class="t-h3">Цвета</h2><p class="note">Тёплая палитра юрты: дерево, медь, золото фурнитуры, светлый войлок. Белый — фон всех страниц, кроме главной.</p></div>
+<div class="swatches">
+<div class="sw"><div class="sw-c" style="background: #140D09"></div><div class="sw-b"><span class="sw-n">Night</span><span class="code">#140D09 · --t-night</span><span class="note">Фон главной (юрта)</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #23160E"></div><div class="sw-b"><span class="sw-n">Ink</span><span class="code">#23160E · --t-ink</span><span class="note">Текст, primary-кнопки, логотип</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #6B5646"></div><div class="sw-b"><span class="sw-n">Muted</span><span class="code">#6B5646 · --t-muted</span><span class="note">Вторичный текст</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #8A5A34"></div><div class="sw-b"><span class="sw-n">Copper</span><span class="code">#8A5A34 · --t-copper</span><span class="note">Надзаголовки, hover, активная ссылка</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #C9A06A"></div><div class="sw-b"><span class="sw-n">Gold</span><span class="code">#C9A06A · --t-gold</span><span class="note">Орнамент, акценты на тёмном</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #F3B877"></div><div class="sw-b"><span class="sw-n">Glow</span><span class="code">#F3B877 · --t-glow</span><span class="note">Свет из юрты, главная кнопка входа</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #F1E7DA"></div><div class="sw-b"><span class="sw-n">Cream</span><span class="code">#F1E7DA · --t-cream</span><span class="note">Текст и кнопки на тёмном</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #F7F3EE"></div><div class="sw-b"><span class="sw-n">Soft</span><span class="code">#F7F3EE · --t-soft</span><span class="note">Плашки, метки, подложки</span></div></div>
+<div class="sw"><div class="sw-c" style="background: #FFFFFF; border-bottom: 1px solid rgba(35,22,14,.12)"></div><div class="sw-b"><span class="sw-n">White</span><span class="code">#FFFFFF · --t-white</span><span class="note">Фон страниц и карточек</span></div></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">03</span><h2 class="t-h3">Типографика</h2><p class="note">Unbounded — заголовки, цены, цифры (всегда заглавными). Manrope — текст, ссылки, кнопки.</p></div>
+<div>
+<div class="type-row"><div class="stack"><span class="code">.t-display</span><span class="note">Unbounded 300 · 34–84 px</span></div><div class="t-display">Мебель с характером</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-h1</span><span class="note">Unbounded 300 · 30–56 px</span></div><div class="t-h1">Прикроватная тумба</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-h2</span><span class="note">Unbounded 300 · 26–44 px</span></div><div class="t-h2">Характеристики</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-h3</span><span class="note">Unbounded 400 · 18–24 px</span></div><div class="t-h3">Заявка на расчёт</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-price</span><span class="note">Unbounded 400 · 18–24 px</span></div><div class="t-price">87 919 ₸</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-eyebrow</span><span class="note">Manrope 600 · 11 px · caps</span></div><div class="t-eyebrow">Коллекция ТАМЫР</div></div>
+<div class="type-row"><div class="stack"><span class="code">.t-lead</span><span class="note">Manrope 400 · 16 px</span></div><p class="t-lead">Традиции, которые становятся частью современного дома.</p></div>
+<div class="type-row"><div class="stack"><span class="code">.t-body</span><span class="note">Manrope 400 · 14 px</span></div><p class="t-body">Рельефный орнамент на каждом фасаде, золотые рейлинги MF Астреа.</p></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">04</span><h2 class="t-h3">Кнопки</h2><p class="note">Только «таблетки». Высота 48 px, малая — 44 px. Текст заглавными, 12 px. Одна главная кнопка на экран.</p></div>
+<div class="btn-grid">
+<div class="panel"><span class="panel-k">На светлом</span><a class="t-btn t-btn--primary" href="#">Заказать</a><a class="t-btn t-btn--outline" href="#">Подробнее</a><a class="t-btn t-btn--outline t-btn--sm" href="#">Обсудить заказ</a></div>
+<div class="panel dark"><span class="panel-k">На тёмном</span><a class="t-btn t-btn--glow" href="#">Войти в юрту</a><a class="t-btn t-btn--light" href="#">Заказать</a><a class="t-btn t-btn--ghost t-btn--sm" href="#">Закрыть юрту</a></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">05</span><h2 class="t-h3">Шапка и подвал</h2><p class="note">Одинаковые на всех страницах. Ссылки: Главная, Коллекция, Каталог, Контакты; справа — «Обсудить заказ». На главной — тёмный вариант.</p></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="frame"><header class="t-nav"><a class="t-brand" href="#" aria-label="ТАМЫР"><span class="t-logo"></span></a><nav class="t-links" aria-label="Пример навигации"><a href="#">Главная</a><a href="#">Коллекция</a><a class="on" href="#">Каталог</a><a href="#">Контакты</a></nav><a class="t-btn t-btn--outline t-btn--sm" href="#">Обсудить заказ</a></header></div>
+<div class="frame dark"><header class="t-nav t-nav--dark"><a class="t-brand" href="#" aria-label="ТАМЫР"><span class="t-logo"></span></a><nav class="t-links" aria-label="Пример навигации на тёмном"><a href="#">Главная</a><a href="#">Коллекция</a><a href="#">Каталог</a><a href="#">Контакты</a></nav><a class="t-btn t-btn--ghost t-btn--sm" href="#">Обсудить заказ</a></header></div>
+<div class="frame"><footer class="t-foot"><a class="t-brand" href="#" aria-label="ТАМЫР"><span class="t-logo"></span></a><nav class="t-foot-links" aria-label="Пример подвала"><a href="#">Коллекция</a><a href="#">Каталог</a><a href="#">Контакты</a><a href="#">WhatsApp</a><a href="#">Instagram</a></nav><small>© 2026 ТАМЫР · Алматы</small></footer></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">06</span><h2 class="t-h3">Формы</h2><p class="note">Поля 52 px, скругление 4 px, рамка Line, в фокусе — Ink. Выбор вариантов — чипы.</p></div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div class="form-demo">
+<div class="field"><label for="ds-name">Имя</label><input class="t-input" id="ds-name" type="text" placeholder="Как к вам обращаться"></div>
+<div class="field"><label for="ds-phone">Телефон</label><input class="t-input" id="ds-phone" type="tel" placeholder="+7 (___) ___-__-__"></div>
+</div>
+<div class="chips"><button type="button" class="t-chip on" aria-pressed="true">Комод</button><button type="button" class="t-chip" aria-pressed="false">Тумба</button><button type="button" class="t-chip" aria-pressed="false">Обувница</button><span class="t-tag">Метка</span></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">07</span><h2 class="t-h3">Карточки</h2><p class="note">Белая карточка, рамка Line, скругление 6 px. При наведении поднимается на 4 px с мягкой тенью.</p></div>
+<div class="cards">
+<article class="t-card demo-card"><span class="t-eyebrow">Спальня</span><h3 class="t-h3">Прикроватная тумба</h3><p class="t-body">Открытая ниша и выдвижной ящик с орнаментом.</p><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><span class="t-price">87 919 ₸</span><a class="t-btn t-btn--primary t-btn--sm" href="#">Заказать</a></div></article>
+<article class="t-card demo-card"><span class="t-eyebrow">Прихожая</span><h3 class="t-h3">Обувница</h3><p class="t-body">Мягкое сиденье и откидной фасад с полками.</p><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><span class="t-price">102 375 ₸</span><a class="t-btn t-btn--primary t-btn--sm" href="#">Заказать</a></div></article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-h"><span class="t-eyebrow">08</span><h2 class="t-h3">Орнамент</h2><p class="note">Мотив қошқар мүйіз и ромб кереге — для дверей юрты, фонов и разделителей. Тонкая линия, без заливки.</p></div>
+<div class="orn">
+<div class="orn-box"><svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 94V58C50 38 66 26 80 32C92 37 92 54 80 57C71 59 67 49 74 45"></path><path d="M50 58C50 38 34 26 20 32C8 37 8 54 20 57C29 59 33 49 26 45"></path><path d="M50 94C42 94 36 88 38 81C40 76 46 76 46 81"></path><path d="M50 94C58 94 64 88 62 81C60 76 54 76 54 81"></path><path d="M50 6L57 17L50 28L43 17Z"></path></g></svg></div>
+<div class="orn-box dark"><svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 94V58C50 38 66 26 80 32C92 37 92 54 80 57C71 59 67 49 74 45"></path><path d="M50 58C50 38 34 26 20 32C8 37 8 54 20 57C29 59 33 49 26 45"></path><path d="M50 94C42 94 36 88 38 81C40 76 46 76 46 81"></path><path d="M50 94C58 94 64 88 62 81C60 76 54 76 54 81"></path><path d="M50 6L57 17L50 28L43 17Z"></path></g></svg></div>
+<div class="orn-box"><svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><path d="M0 60L60 0L120 60L60 120Z M30 60L60 30L90 60L60 90Z" fill="none" stroke="#C8B49D" stroke-width="1"></path></svg></div>
+</div>
+</section>
+
+<section class="sec" style="margin-bottom: 64px">
+<div class="sec-h"><span class="t-eyebrow">09</span><h2 class="t-h3">Сетка и движение</h2><p class="note">Контент до 1320 px, поля 18–64 px. Анимации — плавный выход без отскока.</p></div>
+<div class="tokens">
+<div class="tok"><span class="sw-n">Контейнер</span><span class="code">--t-max: 1320px</span><span class="code">--t-gutter: 18–64px</span></div>
+<div class="tok"><span class="sw-n">Скругления</span><div style="display: flex; gap: 10px"><span class="tok-demo" style="width: 64px; border-radius: 999px"></span><span class="tok-demo" style="width: 44px; border-radius: 6px"></span><span class="tok-demo" style="width: 44px; border-radius: 4px"></span></div><span class="code">кнопки 999 · карточки 6 · поля 4</span></div>
+<div class="tok"><span class="sw-n">Движение</span><span class="code">--t-ease: cubic-bezier(.16,1,.3,1)</span><span class="note">Тексты выезжают из-под маски, товары — по скроллу.</span></div>
+</div>
+</section>
+
+</div>
+</div>
+</body>
+</html>
