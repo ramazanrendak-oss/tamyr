@@ -1,0 +1,85 @@
+/* ТАМЫР — общая дизайн-система сайта (токены + компоненты) */
+:root{
+  --t-night:#140D09;      /* тёмный фон: юрта */
+  --t-ink:#23160E;        /* основной текст, primary-кнопки */
+  --t-muted:#6B5646;      /* вторичный текст */
+  --t-copper:#8A5A34;     /* акцент: надзаголовки, hover */
+  --t-gold:#C9A06A;       /* орнамент, акцент на тёмном */
+  --t-glow:#F3B877;       /* свет из юрты */
+  --t-cream:#F1E7DA;      /* текст на тёмном */
+  --t-soft:#F7F3EE;       /* подложки, плашки */
+  --t-white:#FFFFFF;      /* фон страниц */
+  --t-line:rgba(35,22,14,.12);
+  --t-line-dark:rgba(241,231,218,.22);
+  --t-display:Unbounded,system-ui,sans-serif;
+  --t-body:Manrope,system-ui,sans-serif;
+  --t-r-pill:999px;
+  --t-r-card:6px;
+  --t-r-field:4px;
+  --t-ease:cubic-bezier(.16,1,.3,1);
+  --t-gutter:clamp(18px,4vw,64px);
+  --t-max:1320px;
+}
+
+/* Типографика */
+.t-display{font-family:var(--t-display);font-weight:300;font-size:clamp(34px,5.6vw,84px);line-height:1.04;letter-spacing:-.02em;text-transform:uppercase;margin:0}
+.t-h1{font-family:var(--t-display);font-weight:300;font-size:clamp(30px,3.8vw,56px);line-height:1.05;letter-spacing:-.02em;text-transform:uppercase;margin:0}
+.t-h2{font-family:var(--t-display);font-weight:300;font-size:clamp(26px,3vw,44px);line-height:1.1;letter-spacing:-.01em;text-transform:uppercase;margin:0}
+.t-h3{font-family:var(--t-display);font-weight:400;font-size:clamp(18px,1.8vw,24px);line-height:1.2;text-transform:uppercase;margin:0}
+.t-lead{font-family:var(--t-body);font-size:16px;line-height:1.55;color:var(--t-muted);margin:0}
+.t-body{font-family:var(--t-body);font-size:14px;line-height:1.55;color:var(--t-muted);margin:0}
+.t-eyebrow{font-family:var(--t-body);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--t-copper)}
+.t-price{font-family:var(--t-display);font-weight:400;font-size:clamp(18px,1.6vw,24px)}
+
+/* Кнопки */
+.t-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:var(--t-r-pill);border:1px solid transparent;background:transparent;font:600 12px/1 var(--t-body);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s;white-space:nowrap}
+.t-btn--sm{min-height:44px;padding:0 20px}
+.t-btn--primary{background:var(--t-ink);color:var(--t-white)}
+.t-btn--primary:hover{background:var(--t-copper);color:var(--t-white)}
+.t-btn--outline{border-color:rgba(35,22,14,.3);color:var(--t-ink)}
+.t-btn--outline:hover{border-color:var(--t-ink);color:var(--t-ink)}
+.t-btn--light{background:var(--t-cream);color:var(--t-ink)}
+.t-btn--light:hover{background:var(--t-gold);color:var(--t-ink)}
+.t-btn--ghost{border-color:var(--t-line-dark);background:rgba(20,13,9,.4);color:var(--t-cream)}
+.t-btn--glow{border-color:rgba(243,184,119,.6);background:rgba(20,13,9,.55);color:var(--t-cream)}
+.t-btn--glow:hover{background:var(--t-glow);border-color:var(--t-glow);color:var(--t-night)}
+.t-btn--ghost:hover{border-color:var(--t-cream);background:rgba(241,231,218,.12);color:var(--t-cream)}
+
+/* Шапка */
+.t-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;padding:0 var(--t-gutter);font-family:var(--t-body)}
+.t-brand{display:inline-flex;align-items:center;min-height:44px}
+.t-logo{display:block;width:128px;aspect-ratio:1586 / 160;background:var(--t-ink);-webkit-mask:url(../logo/tamyr-logo.svg) no-repeat center / contain;mask:url(../logo/tamyr-logo.svg) no-repeat center / contain}
+.t-links{display:flex;gap:clamp(18px,2.6vw,40px);margin:0;padding:0;list-style:none}
+.t-links a{display:inline-block;padding:12px 0;font-size:14px;font-weight:500;color:var(--t-ink);text-decoration:none;transition:color .2s}
+.t-links a:hover,.t-links a.on{color:var(--t-copper)}
+.t-nav--dark .t-logo{background:var(--t-cream)}
+.t-nav--dark .t-links a{color:var(--t-cream)}
+.t-nav--dark .t-links a:hover{color:var(--t-gold)}
+
+/* Подвал */
+.t-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:32px 0;border-top:1px solid var(--t-line);font-family:var(--t-body)}
+.t-foot small{font-size:12px;color:var(--t-muted)}
+.t-foot-links{display:flex;flex-wrap:wrap;gap:24px}
+.t-foot-links a{font-size:13px;color:var(--t-muted);text-decoration:none}
+.t-foot-links a:hover{color:var(--t-ink)}
+
+/* Поля и чипы */
+.t-input{width:100%;min-height:52px;padding:14px 16px;border:1px solid var(--t-line);border-radius:var(--t-r-field);background:var(--t-white);font:400 15px/1.4 var(--t-body);color:var(--t-ink);transition:border-color .2s}
+.t-input:focus{outline:none;border-color:var(--t-ink)}
+.t-chip{min-height:44px;padding:0 18px;border:1px solid var(--t-line);border-radius:var(--t-r-pill);background:var(--t-white);color:var(--t-ink);font:500 14px/1 var(--t-body);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.t-chip:hover{border-color:var(--t-ink)}
+.t-chip.on{background:var(--t-ink);border-color:var(--t-ink);color:var(--t-white)}
+.t-tag{display:inline-flex;align-items:center;padding:6px 10px;border-radius:var(--t-r-pill);background:var(--t-soft);font:600 11px/1 var(--t-body);letter-spacing:.08em;text-transform:uppercase;color:var(--t-muted)}
+
+/* Карточка */
+.t-card{background:var(--t-white);border:1px solid var(--t-line);border-radius:var(--t-r-card);overflow:hidden;transition:box-shadow .4s ease,transform .4s var(--t-ease)}
+.t-card:hover{box-shadow:0 18px 50px rgba(35,22,14,.12);transform:translateY(-4px)}
+
+/* Мобильная шапка: ссылки уходят во второй ряд */
+@media (max-width:900px){
+  .t-nav{flex-wrap:wrap;height:auto;padding-top:14px;padding-bottom:6px;row-gap:0}
+  .t-nav > .t-btn{display:none}
+  .t-links{order:3;width:100%;justify-content:space-between;gap:12px}
+  .t-links a{font-size:13px}
+}
+[hidden]{display:none !important}
